@@ -1,0 +1,12 @@
+Inicjalizacja projektu w uv: uv init
+Dodajemy potrzebne pakiety: uv add ansys-fluent-core ansys-geometry-core pyaedt mcp
+Utwórz plik server.py i .vscode.mcp.json
+Ctrl+shift+p > Manage Language Model > dodajemy nasz model i klucz API
+Sprawdzamy czy serwer działa: uv run server.py > jeżeli tak to zatrzymujemy go ctrl+C
+Przykładowe zapytanie: 
+    Korzystając z narzędzi w server.py pyansys-workspace, wykonaj następującą sekwencję:
+    1. Najpierw sprawdź zainstalowane wersje bibliotek PyAnsys (check_ansys_packages).
+    2. Następnie uruchom sesję Ansys Fluent z widocznym GUI na 4 rdzeniach w katalogu roboczym D:\Mixing_tee (start_fluent_session).
+    3. Wczytaj przypadek D:\Mixing_tee\mixing-tee.cas.h5 i wykonaj 100 iteracji testowych (load_case_and_test_run).
+    4. Wykonaj post-processing dla 10 przekrojów z naniesionym konturem pola prędkości
+    5. Nie zamykaj sesji Fluenta po zakończeniu obliczeń.

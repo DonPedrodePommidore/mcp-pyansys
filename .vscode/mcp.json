@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "pyansys-workspace": {
+      "type": "stdio",
+      "command": "D:\\PyAnsys\\Projekt\\.venv\\Scripts\\python.exe",
+      "args": [
+        "D:\\PyAnsys\\Projekt\\server.py"
+      ]
+    }
+  }
+}

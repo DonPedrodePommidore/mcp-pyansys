@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "pyansys-workspace": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/PELNA/SCIEZKA/DO/ansys-mcp-workspace",
+        "run",
+        "server.py"
+      ],
+      "env": {
+        "AWP_ROOT252": "/usr/ansys_inc/v252"
+      }
+    }
+  }
+}
